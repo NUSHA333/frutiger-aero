@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аккаунт — Aero Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header></header>
+
+    <main>
+        <section class="glass" id="authBox">
+            <h1>Аккаунт</h1>
+
+            <div class="tabs">
+                <button class="btn on" data-m="login">Вход</button>
+                <button class="btn" data-m="register">Регистрация</button>
+            </div>
+
+            <form id="authForm">
+                <label for="name">Имя пользователя</label>
+                <input id="name" autocomplete="username" required>
+
+                <label for="pw">Пароль</label>
+                <input id="pw" type="password" autocomplete="current-password" required>
+
+                <div id="r2" hidden>
+                    <label for="pw2">Повторите пароль</label>
+                    <input id="pw2" type="password" autocomplete="new-password">
+                </div>
+
+                <p>
+                    <button class="btn" id="go">Войти</button>
+                </p>
+
+                <p class="msg" id="msg" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="glass" id="profile" hidden>
+            <h1>Привет, <span id="who"></span>!</h1>
+
+            <p>
+                Рекорд в пузырьках: <b id="best">0</b>
+                <br>
+                В Aero Space с <b id="since"></b>
+            </p>
+
+            <button class="btn green" id="logout">Выйти</button>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

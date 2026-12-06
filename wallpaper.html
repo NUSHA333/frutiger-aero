@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обои — Aero Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header></header>
+
+    <main>
+        <section class="glass">
+            <h1>Конструктор обоев</h1>
+
+            <p>
+                Настройте небо, траву и пузыри, потом скачайте PNG 1280×720.
+            </p>
+
+            <canvas id="wp" aria-label="Предпросмотр обоев"></canvas>
+
+            <input type="hidden" id="seed" value="7">
+
+            <div class="ctl">
+                <label>
+                    Небо сверху
+                    <input type="color" id="c1" value="#4fb8f0">
+                </label>
+
+                <label>
+                    Небо снизу
+                    <input type="color" id="c2" value="#d4f3ff">
+                </label>
+
+                <label>
+                    Оттенок травы
+                    <input type="range" id="hue" min="60" max="160" value="100">
+                </label>
+
+                <label>
+                    Пузыри
+                    <input type="range" id="n" min="0" max="60" value="25">
+                </label>
+
+                <label>
+                    <input type="checkbox" id="rays" checked>
+                    Лучи света
+                </label>
+            </div>
+
+            <button class="btn" id="rnd">Случайные обои</button>
+
+            <button class="btn green" id="dl">Скачать PNG</button>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

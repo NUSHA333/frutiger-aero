@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра — Aero Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header></header>
+
+    <main>
+        <section class="glass">
+            <h1>Пузырьки</h1>
+
+            <div class="stats">
+                <span>
+                    Очки: <span id="score">0</span>
+                </span>
+
+                <span>
+                    Время: <span id="time">30</span>
+                </span>
+
+                <span>
+                    Рекорд: <span id="bestNow">0</span>
+                </span>
+            </div>
+
+            <div id="arena"></div>
+
+            <p>
+                <button class="btn" id="start">Старт</button>
+            </p>
+
+            <p class="msg" id="gmsg" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

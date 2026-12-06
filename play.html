@@ -1,43 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Игра — Aero Space</title>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Игры — Aero Space</title>
     <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+  </head>
+  <body>
     <header></header>
-
     <main>
-        <section class="glass">
-            <h1>Пузырьки</h1>
+      <section class="glass" id="hub">
+        <h1>Игры</h1>
 
-            <div class="stats">
-                <span>
-                    Очки: <span id="score">0</span>
-                </span>
+        <div class="tabs">
+          <button class="btn on" data-g="bubbles">Пузыри</button>
+          <button class="btn" data-g="fish">Рыбка</button>
+          <button class="btn" data-g="memory">Мемори</button>
+          <button class="btn" data-g="quiz">Викторина</button>
+        </div>
 
-                <span>
-                    Время: <span id="time">30</span>
-                </span>
+        <div class="gp" id="g-bubbles">
+          <p>Лопайте пузыри за 30 секунд. Чем меньше пузырь, тем больше очков.</p>
+          <div class="stats">
+            <span>Очки: <span id="score">0</span></span>
+            <span>Время: <span id="time">30</span></span>
+          </div>
+          <div id="arena"></div>
+          <p><button class="btn" id="start">Старт</button></p>
+          <p class="msg" id="gmsg" aria-live="polite"></p>
+        </div>
 
-                <span>
-                    Рекорд: <span id="bestNow">0</span>
-                </span>
-            </div>
+        <div class="gp" id="g-fish" hidden>
+          <p>Найдите яркую рыбку среди обычных. Ошибка отнимает 2 секунды, а поле растёт с каждым успехом.</p>
+          <div class="stats">
+            <span>Найдено: <span id="fScore">0</span></span>
+            <span>Время: <span id="fTime">30</span></span>
+          </div>
+          <div class="tiles" id="fishBox"></div>
+          <p><button class="btn" id="fStart">Старт</button></p>
+          <p class="msg" id="fMsg" aria-live="polite"></p>
+        </div>
 
-            <div id="arena"></div>
+        <div class="gp" id="g-memory" hidden>
+          <p>Найдите все пары. Чем меньше ходов, тем больше очков.</p>
+          <div class="stats">
+            <span>Ходы: <span id="mMoves">0</span></span>
+          </div>
+          <div class="mem" id="memBox"></div>
+          <p><button class="btn" id="mStart">Перемешать заново</button></p>
+          <p class="msg" id="mMsg" aria-live="polite"></p>
+        </div>
 
-            <p>
-                <button class="btn" id="start">Старт</button>
-            </p>
-
-            <p class="msg" id="gmsg" aria-live="polite"></p>
-        </section>
+        <div class="gp" id="g-quiz" hidden>
+          <p>Пять вопросов об истории стиля, по 20 очков за верный ответ.</p>
+          <div id="quizBox"></div>
+          <p><button class="btn" id="qStart">Начать</button></p>
+          <p class="msg" id="qMsg" aria-live="polite"></p>
+        </div>
+      </section>
     </main>
-
     <script src="app.js"></script>
-</body>
+  </body>
 </html>
